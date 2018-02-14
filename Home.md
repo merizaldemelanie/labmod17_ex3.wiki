@@ -1,4 +1,4 @@
-# VASCA DEA - Ideal Standard
+# LAVABO TESI - Ideal Standard
 
 
 ## 1-Creo un box delle dimensioni del lavabo, aggiungo due loops verticali e due orizzontali.
