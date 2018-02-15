@@ -1,27 +1,33 @@
 # LAVABO TESI - Ideal Standard
 
 
-## 1-Creo un box delle dimensioni del lavabo, aggiungo due loops verticali e due orizzontali.
-![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/1-box.png)
+## 1-Creo un box delle dimensioni del lavabo e con il comando "Inset" inizio a modellare l'interno del lavabo.
+
+![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/1BOX.png)
 
 
 
-## 2- Aggiungo 3 loops (orizzontali e verticali) e  cancello le facce che si creano al centro. Infine con il comando "Bevel" ricreo la concavità del lavandino.
-![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/2-aggiunta%20loop.png)
+
+## 2- Seleziono la superficie creata e con il comando "Bevel" ricreo la concavità del lavandino. Uso nuovamente il comando "Inset" per iniziare a creare i fori.
+
+![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/2bevel.png)
 
 
 
-## 3- Seleziono i vertici e li sposto creando un ottagono. La stessa operazione la farò per gli altri fori.
-![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/3-creazione%20foro.png)
+## 3- Ripeto la stessa operazione per creare gli altri fori, usando anche il comando "scale".
+
+![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/3fori.png)
 
 
 
-## 4- Seleziono il bordo e con "Shift+move" creo un bordo sul foro. Seleziono la faccia ottagonale e con il comando "Bevel" ricreo il tubo di scarico.
-![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/4-aggiunta%20dettagli.png)
+## 4- Seleziono i duel Edges laterali della base del lavabo e li sposto verso l'interno. Ripeto l'operazione con gli spigoli interni. Per gli spigoli del bordo del lavabo aumento i Crease a 1.
+
+![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/4edges.png)
 
 
 
-## 5- Parto da un box e rendo l'oggetto trasparente con "Alt+X" e aggiungo alcuni loops. Seleziono una delle facce laterali e con il comando "Move" la sposto seguendo l'immagine.
+
+## 5- Modellazione rubinetto:Parto da un box e rendo l'oggetto trasparente con "Alt+X" e aggiungo alcuni loops. Seleziono una delle facce laterali e con il comando "Move" la sposto seguendo l'immagine.
 ![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/5-modellazione%20rubinetto.png)
 
 
