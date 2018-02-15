@@ -1,7 +1,7 @@
 # LAVABO TESI - Ideal Standard
 
 
-## 1-Creo un box delle dimensioni del lavabo e con il comando "Inset" inizio a modellare l'interno del lavabo.
+## 1-Creo un box delle dimensioni del lavabo e con il comando "Inset" inizio a modellare l'interno.
 
 ![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/1BOX.png)
 
@@ -52,5 +52,5 @@
 
 
 
-## 10 - Aggiungo il turbosmooth con 3 iterazioni portando i Crease a 1 dove necessario. Unisco rubinetto e lavabo con "Attach"
+## 10 - Aggiungo il turbosmooth con 3 iterazioni portando i Crease a 1 dove necessario. Unisco rubinetto e lavabo con "Attach".
 ![](https://github.com/merizaldemelanie/labmod17_ex3/blob/master/img/tutorial/10-lavabo%20con%20rubinetto.png)
